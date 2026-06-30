@@ -1,3 +1,8 @@
+> [!IMPORTANT]
+> This repository has been archived and is no longer maintained.
+> The code is provided for historical reference and may contain unpatched or unknown vulnerabilities.
+> It should not be used in production systems.
+
 # Openstudio Building Energy Standard Measures Gem
 
 The OpenStudio Building Energy Standard Measures Rep is a comprehensive collection of innovative OpenStudio measures designed to facilitate energy code analysis. OpenStudio is a cutting-edge platform brings together physics-based building energy modeling (BEM), BEM process automation, and large-scale computing capabilities. The platform empowers a wide array of applications for building energy analysis. An OpenStudio measure comprises a set of programmatic instructions, typically in Ruby scripts, engineered to automate energy model queries and transformations. The measures in this repository expand and customize the OpenStudio framework to support diverse energy code related workflows. These workflows encompass, but are not limited to, exploratory design analysis on typical buildings, data acquisition for energy code compliance, and the streamlined automation of energy code modeling.
